@@ -90,4 +90,5 @@ class DefaultFirebaseOptions {
     storageBucket: 'final-project-7216f.firebasestorage.app',
     measurementId: 'G-8CE54XMJ9X',
   );
+
 }
